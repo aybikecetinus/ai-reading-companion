@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Reading Companion</title>
+
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AI Reading Companion</h1>
+
+        <p>Your personal AI English tutor.</p>
+
+        <div id="status">
+            Extension is ready to test.
+        </div>
+
+        <button id="testButton">
+            Test Extension
+        </button>
+
+        <hr>
+
+        <h2>Selected Text</h2>
+
+        <button id="getTextButton">
+            Get Selected Text
+        </button>
+
+        <textarea
+            id="selectedText"
+            placeholder="Your selected text will appear here..."
+            readonly
+        ></textarea>
+
+        <hr>
+
+        <h2>AI Assistant</h2>
+
+        <button id="toggleMascotButton">
+            Show / Hide AI Mascot
+        </button>
+
+        <button id="startReadingButton">
+            Start Reading
+        </button>
+
+        <hr>
+
+        <h2>Audio Settings</h2>
+
+        <button id="microphoneTestButton">
+            Microphone Test
+        </button>
+
+    </div>
+
+    <script src="popup.js"></script>
+
+</body>
+
+</html>

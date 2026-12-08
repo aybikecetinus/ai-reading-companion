@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Microphone Test</title>
+
+    <link rel="stylesheet" href="microphone-test.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="avatar">🦉</div>
+
+        <h1>AI Reading Companion</h1>
+
+        <h2>Microphone Test</h2>
+
+        <p>
+            Start your microphone and speak to test
+            your audio input.
+        </p>
+
+        <div id="microphoneStatus">
+            Microphone is off.
+        </div>
+
+        <div class="audio-section">
+
+            <label>Microphone Level</label>
+
+            <progress
+                id="audioLevel"
+                value="0"
+                max="100">
+            </progress>
+
+            <div id="levelText">0%</div>
+
+        </div>
+
+        <button id="startMicrophone">
+            Start Microphone
+        </button>
+
+        <button id="stopMicrophone" disabled>
+            Stop Microphone
+        </button>
+
+        <div class="footer">
+            Audio is processed locally during this test.
+        </div>
+
+    </div>
+
+    <script src="microphone-test.js"></script>
+
+</body>
+
+</html>
